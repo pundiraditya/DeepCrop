@@ -1,11 +1,7 @@
 # 🌱 DeepCrop
-
-AI-Powered Smart Agriculture Platform built with **Next.js** and **OpenAI API**.
+AI-Powered Smart Agriculture Platform built with Next.js and OpenAI API.
 
 DeepCrop helps farmers, students, and agriculture enthusiasts get intelligent crop recommendations, farming insights, and AI-based assistance using modern web technologies and artificial intelligence.
-
----
-
 ## 🚀 Features
 
 * 🌾 AI-based crop recommendation system
