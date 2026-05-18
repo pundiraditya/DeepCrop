@@ -13,7 +13,6 @@ DeepCrop helps farmers, students, and agriculture enthusiasts get intelligent cr
 * ⚡ Fast API handling and optimized frontend
 * 🔐 Secure environment variable management
 
-
 ## 🛠️ Tech Stack
 
 ### Frontend
